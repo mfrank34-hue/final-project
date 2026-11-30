@@ -7,7 +7,7 @@ temperature in Charlotte, North Carolina.
 
 We will examine temperature, rainfall, and seasonal
 patterns to identify relationships that may improve
-the accuracy of temperature predictions.
+the accuracy of temperature predictions and whether it will rain.
 
 ## Group Members
 - Madeline Frank
