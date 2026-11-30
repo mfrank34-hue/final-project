@@ -13,4 +13,5 @@ the accuracy of temperature predictions.
 - Madeline Frank
 - Deleecia Crouch
 - Nandu Avulapati
-- Sarah Spielbauer 
+- Sarah Spielbauer
+- Trishanth Ghattamaneni
