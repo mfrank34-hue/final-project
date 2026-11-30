@@ -15,3 +15,9 @@ the accuracy of temperature predictions.
 - Nandu Avulapati
 - Sarah Spielbauer
 - Trishanth Ghattamaneni
+
+## Code & Notebooks
+
+* [Project 3 Notebook](./Project3.ipynb)
+* [Weather Notebook](./WeatherNotebook%202.html)
+* [Dataset (loaddata.csv)](./loaddata.csv)
