@@ -16,6 +16,8 @@ the accuracy of temperature predictions.
 - Sarah Spielbauer
 - Trishanth Ghattamaneni
 
+## [Background On Our Project](./README.md)
+
 ## Code & Notebooks
 
 * [Project 3 Notebook](./Project3.ipynb)
