@@ -1,0 +1,5 @@
+model,MAE_F_mean,MAE_F_std,RMSE_F_mean,RMSE_F_std,R2_mean,R2_std
+Persistence baseline,5.1261,0.299,6.847,0.3001,0.7655,0.05
+Linear regression,4.5012,0.322,5.8823,0.4091,0.8271,0.0383
+Ridge regression,4.4845,0.3333,5.8593,0.4231,0.8283,0.0391
+Random forest,4.7738,0.5575,6.2557,0.7368,0.805,0.046

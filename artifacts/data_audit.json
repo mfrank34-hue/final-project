@@ -1,0 +1,36 @@
+{
+  "raw_rows":2156,
+  "exact_duplicate_rows":31,
+  "unique_days":2125,
+  "first_date":"2021-01-01",
+  "last_date":"2026-10-26",
+  "missing_calendar_days":0,
+  "missing_model_values":{
+    "temp_high":0,
+    "temp_low":0,
+    "dew_high":0,
+    "dew_low":0,
+    "humidity":0,
+    "max_wind":0,
+    "pressure":0,
+    "precip":0
+  },
+  "trace_precipitation_days":0,
+  "precipitation_over_5_in_days":4,
+  "precipitation_over_5_in_dates":[
+    "2021-06-07",
+    "2024-01-09",
+    "2024-08-08",
+    "2024-09-26"
+  ],
+  "wind_over_75_mph_days_corrected_for_model":2,
+  "wind_over_75_mph_dates_corrected_for_model":[
+    "2022-06-28",
+    "2023-01-14"
+  ],
+  "dew_point_below_minus_20_F_days_corrected_for_model":1,
+  "dew_point_below_minus_20_F_dates_corrected_for_model":[
+    "2022-11-21"
+  ],
+  "past_only_imputed_values":3
+}

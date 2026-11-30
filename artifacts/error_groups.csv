@@ -1,0 +1,11 @@
+group,value,days,selected_MAE_F,baseline_MAE_F
+season,Fall,56,4.4013,4.8214
+season,Spring,92,5.6229,6.6848
+season,Summer,92,2.7205,3.2826
+season,Winter,59,5.3443,6.9153
+previous_day_rain,False,227,4.2692,4.8722
+previous_day_rain,True,72,5.0039,6.7917
+target_high_at_least_90F,False,236,4.9489,6.2076
+target_high_at_least_90F,True,63,2.5627,2.0635
+day_to_day_change_at_least_10F,False,253,3.5467,3.6759
+day_to_day_change_at_least_10F,True,46,9.3928,14.4565
