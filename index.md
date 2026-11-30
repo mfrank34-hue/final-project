@@ -20,7 +20,6 @@ the accuracy of temperature predictions.
 
 ## Code & Notebooks
 
-* [Current, runnable analysis notebook](./Project3.ipynb)
-* [Analysis script](./weather_analysis.py)
-* [Reproducibility instructions](./README.md)
+* [Project 3 Notebook](./Project3.ipynb)
+* [Weather Notebook](./WeatherNotebook%202.html)
 * [Dataset (loaddata.csv)](./loaddata.csv)
