@@ -1,11 +1,10 @@
 # Charlotte next-day weather models
 
-This repository uses daily Charlotte weather observations to study two questions:
+This repository uses daily Charlotte weather observations to study the following question:
 
-1. Can a linear regression predict tomorrow's maximum temperature (°F) from the previous seven days of high temperature, low temperature, rainfall, and the calendar date?
-2. Can a decision tree estimate whether tomorrow will have measurable rain? A **rain** decision is made when its estimated probability is **greater than 15%**.
+How accurately can we predict tomorrow’s maximum temperature in Charlotte and whether or not it will rain using the previous seven days' temperature and rainfall data?
 
-The modeling code is in [`weather_models.py`](weather_models.py). The held-out results are in [`model_results.md`](model_results.md). This phase contains the two requested models; the course rubric requires a third trained model for the final report.
+The modeling code is in [`WeatherNotebook2.html`](WeatherNotebook2.html) and [`Project3.ipynb`](Project3.ipynb). The code contains our dataset and cleaning, our baseline and models for predicting maximum temperature, our classification models for predicting rainfall, and all visuals and comparison graphics. 
 
 ## Data and preparation
 
