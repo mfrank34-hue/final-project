@@ -14,10 +14,11 @@ The original CSV includes high and low temperatures, dew point, humidity, maximu
 
 ## Modeling and validation
 
-- **Linear regression:** ordinary least squares, fitted after scaling input columns using training data only. It uses all seven preceding days; training data was gathered from 2021- 2025 data, testing data was gathered from 2026. We used s time series split to create our model. Baseline: tomorrow's high equals today's high. Evaluation: MAE, RMSE, and R².
-- **Decision tree:** modeled a gradient boosting classifier, logistic regression, and random forest. Baselines: majority baseline; says everyday is dry. Evaluation: accuracy, precision, recall, F1, Brier score, and confusion matrix. 
-
+- ** Next day maximum temperature - Linear regression:** We compared Ordinary Least Squares (OLS), Ridge Regression, Random Forest Regressor, and Gradient Boosting Regressor against a persistence baseline (tomorrow's high equals today's high). Models were trained on 2021–2025 data using a 5-fold expanding time-series split (with feature scaling fit on training folds only) and tested on 2026 data. Evaluation metrics: MAE, RMSE, R², within-±3°F/±5°F hit rates, and max error.
+- ** Next-day rainfall occurrence (classification): ** We compared class-balanced Logistic Regression, Random Forest Classifier, and Gradient Boosting Classifier against a majority-class baseline (predicting every day is dry). Evaluation metrics: accuracy, precision, recall, F1-score, and confusion matrix.
+ 
 Targets through December 31, 2025 form the training set; January 1 through October 26, 2026 are held out for testing. This chronological split checks later weather without using 2026 labels to fit or select the models. 
+
 
 ## Reproduce the results
 
