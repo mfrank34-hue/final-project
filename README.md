@@ -26,5 +26,4 @@ Use Python 3.10 or later:
 Run the notebook script by downloading the dataset and loading it in place of the current path. To run the html file, download the file and input the code into Python. 
 
 
-The final report still needs a third trained model, exploratory visualizations, peer-reviewed background sources, analysis of measurement and social effects, and group contribution details. Model results should be described as predictions from historical associations, not causal effects or operational forecasts. The group should check the source records and assess whether errors differ by season or weather conditions before interpreting possible uses.
 
